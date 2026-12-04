@@ -6,3 +6,6 @@ Even though Nintendo and Rare pretty much cannot earn from buying the game anymo
 Special thanks to these GitHub Repositories for making this project possible:  
 https://github.com/n64decomp/perfect_dark  
 https://github.com/perfect-dark-pc-port/perfect_dark
+## Screenshots
+- PerfectDark-WASM Settings
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/7cb7086f-c8fa-4df6-8e82-165c47e42067" />
